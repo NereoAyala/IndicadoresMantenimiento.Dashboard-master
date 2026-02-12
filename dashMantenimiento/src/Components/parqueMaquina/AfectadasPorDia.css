@@ -1,0 +1,14 @@
+div.containerAFE{
+    height: 95%;
+    border-radius: 10px;
+    padding-left: 10px;
+    padding-right: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+}
+
+div.containerAFE p.titulo{
+    margin: 0;
+    padding: 0;
+}

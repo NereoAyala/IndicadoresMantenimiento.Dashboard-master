@@ -1,0 +1,119 @@
+div.sectores{
+    display: flex;
+    flex-direction: column;
+    height: 90%;
+    margin: 0;
+    padding: 10px;
+
+}
+
+div.cerrado{
+    display: none;
+}
+div.seleccionar{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+div.selectorBotones{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px;
+    align-items: center;
+    flex: 1 1 auto;
+    min-width: 0;
+}
+
+div.selectorControles{
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    min-width: 120px;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+span.comoBoton{
+    font-size: 1rem;
+    background-color: var(--colorGris);
+    padding: 2px 8px 2px 8px;
+    margin: 0px 2px 0px 2px;
+    border-radius: 5px 5px 0px 0px ;
+    color: white;
+    cursor: pointer;
+    white-space: nowrap;
+}
+span.marcado{
+    background-color: rgb(72, 146, 72);
+}
+
+button.btnControl{
+    border: none;
+    border-radius: 6px;
+    padding: 4px 10px;
+    color: #ffffff;
+    font-size: 0.85rem;
+    cursor: pointer;
+    background: linear-gradient(180deg, rgba(72, 146, 72, 0.9), rgba(44, 97, 44, 0.9));
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.25);
+}
+
+button.btnControl.pausar{
+    background: linear-gradient(180deg, rgba(184, 90, 58, 0.95), rgba(131, 54, 31, 0.95));
+}
+
+button.btnControl.reanudar{
+    background: linear-gradient(180deg, rgba(72, 146, 72, 0.95), rgba(44, 97, 44, 0.95));
+}
+
+button.btnControl.nav{
+    min-width: 72px;
+}
+
+button.btnControl:disabled{
+    opacity: 0.5;
+    cursor: not-allowed;
+    box-shadow: none;
+}
+
+p.paginadorTextoInfo{
+    margin: 6px 0 0 0;
+    color: #dfe6df;
+    text-align: center;
+    width: 100%;
+}
+
+div.paginadorWrap{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+    margin-top: 2px;
+    width: 100%;
+}
+
+div.paginadorBottom{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+
+div.cardsMaquinas{
+    display: flex;
+    flex: 1 1 auto;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    margin-top: 6px;
+    margin-bottom: 0px;
+    justify-content: space-evenly;
+    padding-top: 6px;
+    padding-bottom: 4px;
+    align-content: flex-start;
+
+    
+}

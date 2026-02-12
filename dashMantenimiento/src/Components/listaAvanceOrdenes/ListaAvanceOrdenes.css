@@ -1,0 +1,158 @@
+div.ListaAvanceOrdenes{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    width: 100%;
+    height: 100%;
+}
+table.tablaAvance{
+    width: 100%;
+    border-collapse: collapse;
+}
+table.tablaAvance thead{
+    position: sticky;
+    top: 0;
+    background-color: var(--colorfondo);
+    z-index: 1;
+}
+table.tablaAvance thead th.tituloHead{
+    font-weight: lighter;
+    font-size: 1.1em;
+}
+table.principio th,
+table.principio td {
+    border: 1px solid var(--colorTabla);
+    border: 1px solid white;
+}
+table thead th{
+    font-size:1vw ;
+}
+table tbody tr td.nombre{
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    max-width: 10em;
+    border: 1px solid white;    
+}
+table tbody tr td.otop{
+    width: 4em;
+    border: 1px solid white;
+    text-align: center;
+}
+
+td.avanceCT{
+    width: 6em;
+    border: 1px solid white;
+}
+div.porcentaje{
+    display: flex;
+    justify-content: initial;
+}
+div.barra{
+    margin: .5px;
+    width: 5px;
+    border: 1px solid rgb(122, 120, 120);
+    background-color: none;
+    border-radius: 3px;
+}
+div.barra0{
+    margin: .5px;
+    width: 5px;
+    border: 1px solid red;
+    background-color: red;
+    border-radius: 3px;
+}
+div.barra1{
+    margin: .5px;
+    width: 5px;
+    border: 1px solid red;
+    background-color: red;
+    border-radius: 3px;
+}
+div.barra2{
+    margin: .5px;
+    width: 5px;
+    border: 1px solid rgb(255, 102, 0);
+    background-color: rgb(255, 102, 0);
+    border-radius: 3px;
+}
+div.barra3{
+    margin: .5px;
+    width: 5px;
+    border: 1px solid rgb(250, 194, 9);
+    background-color: rgb(250, 194, 9);
+    border-radius: 3px;
+}
+div.barra4{
+    margin: .5px;
+    width: 5px;
+    border: 1px solid yellow;
+    background-color: yellow;
+    border-radius: 3px;
+}
+div.barra5{
+    margin: .5px;
+    width: 5px;
+    border: 1px solid rgb(208, 255, 0);
+    background-color: rgb(208, 255, 0);
+    border-radius: 3px;
+}
+div.barra6{
+    margin: .5px;
+    width: 5px;
+    border: 1px solid rgb(1, 204, 1);
+    background-color: rgb(1, 204, 1);
+    border-radius: 3px;
+}
+table tbody tr td.oNumero{
+    width: 5em;
+    border: 1px solid white;
+    text-align: center;
+}
+table tbody tr td.oCliente{
+    max-width: fit-content;
+    margin-left: 5px;
+    border: 1px solid white;
+}
+table tbody tr td.cantPiezas{
+    width: 5em;
+    border: 1px solid white;
+    text-align: center;
+}
+
+table tbody tr.activaVerde {
+color: rgb(77, 156, 57);
+}
+
+div.paginado{
+    margin-top: 10px;
+    margin-bottom: 10px;
+    text-align: right;
+}
+
+.modal-overlay {
+  position: fixed;
+  background: rgba(0,0,0,0.5);
+  background-color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  z-index: 999;
+  width: 30%;
+  height: 20vh;
+overflow: hidden;
+}
+.modal-content {
+ max-height: 50vh; /* limita la altura máxima del modal */
+  overflow-y: auto; /* hace scroll si es necesario */
+  background-color: white;
+  padding: 20px;
+  border-radius: 10px;
+  color: black;
+}
+
+.modal-overlay h3{
+    color: black;
+}
